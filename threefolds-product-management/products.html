@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ThreeFolds – Products</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/products.css">
+</head>
+<body>
+  <header class="tf-header">
+    <div class="tf-brand">
+      <img src="assets/img/logo.png" alt="ThreeFolds Logo" class="tf-logo">
+      <span class="tf-brand-name">ThreeFolds</span>
+    </div>
+    <div class="tf-header-actions">
+      <button class="btn btn-outline" onclick="window.location.href='dashboard.html'">
+        Dashboard
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+      <section class="products-header">
+        <div>
+          <h1>Dog Food Products</h1>
+          <p>Manage, sort, search, and update dog food items.</p>
+        </div>
+        <button id="openAddProductModal" class="btn btn-primary">
+          + Add Product
+        </button>
+      </section>
+
+      <section class="products-filters">
+        <input type="text" id="searchInput" placeholder="Search by name...">
+
+        <select id="brandFilter">
+          <option value="">All Brands</option>
+        </select>
+
+        <select id="categoryFilter">
+          <option value="">All Categories</option>
+          <option value="Dry Food">Dry Food</option>
+          <option value="Wet Food">Wet Food</option>
+          <option value="Treats">Treats</option>
+        </select>
+
+        <select id="sortSelect">
+          <option value="">Sort by</option>
+          <option value="name-asc">Name (A–Z)</option>
+          <option value="name-desc">Name (Z–A)</option>
+          <option value="price-asc">Price (Low–High)</option>
+          <option value="price-desc">Price (High–Low)</option>
+        </select>
+      </section>
+
+      <section class="products-table-section">
+        <table class="products-table">
+          <thead>
+            <tr>
+              <th>Image</th>
+              <th>Name</th>
+              <th>Brand</th>
+              <th>Category</th>
+              <th>Price</th>
+              <th>Code</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="productsTableBody">
+            <!-- filled by JS -->
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div id="productModal" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="productModalTitle">Add Product</h2>
+      <form id="productForm">
+        <input type="hidden" id="productId">
+
+        <div class="form-group">
+          <label for="productName">Name</label>
+          <input id="productName" required>
+        </div>
+
+        <div class="form-group">
+          <label for="productBrand">Brand</label>
+          <input id="productBrand" required>
+        </div>
+
+        <div class="form-group">
+          <label for="productCode">Code</label>
+          <input id="productCode" required>
+        </div>
+
+        <div class="form-group">
+          <label for="productCategory">Category</label>
+          <select id="productCategory" required>
+            <option value="Dry Food">Dry Food</option>
+            <option value="Wet Food">Wet Food</option>
+            <option value="Treats">Treats</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="productPrice">Price</label>
+          <input id="productPrice" type="number" min="0" step="1" required>
+        </div>
+
+        <div class="form-group">
+          <label for="productImage">Image URL</label>
+          <input id="productImage" type="url">
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="closeProductModal">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/components/sidebar.js"></script>
+  <script src="assets/components/productTable.js"></script>
+  <script src="assets/components/productModal.js"></script>
+</body>
+</html>

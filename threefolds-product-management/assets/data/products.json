@@ -1,0 +1,66 @@
+[
+    {
+      "name": "Pedigree Adult Beef 1.3kg",
+      "brand": "Pedigree",
+      "code": "PDG-001",
+      "category": "Dry Food",
+      "price": 185,
+      "image": "https://images.pedigree.com.ph/media/packshots/pedigree-adult-beef-1.3kg.png"
+    },
+    {
+      "name": "Royal Canin Medium Adult 4kg",
+      "brand": "Royal Canin",
+      "code": "RCN-002",
+      "category": "Dry Food",
+      "price": 1650,
+      "image": "https://www.royalcanin.com/content/dam/royal-canin/products/dog/adult/medium-adult-dry.png"
+    },
+    {
+      "name": "IAMS MiniChunks Adult 1.5kg",
+      "brand": "IAMS",
+      "code": "IMS-003",
+      "category": "Dry Food",
+      "price": 520,
+      "image": "https://www.iams.com/images/product/iams-minichunks.png"
+    },
+    {
+      "name": "Vitality Classic Dog Food 20kg",
+      "brand": "Vitality",
+      "code": "VTL-004",
+      "category": "Dry Food",
+      "price": 1650,
+      "image": "https://www.vitalitydogfood.com/wp-content/uploads/2020/05/vitality-classic-20kg.png"
+    },
+    {
+      "name": "Good Boy Dog Food 1kg",
+      "brand": "Good Boy",
+      "code": "GBY-005",
+      "category": "Dry Food",
+      "price": 120,
+      "image": "https://goodboydogfood.com/wp-content/uploads/2021/01/goodboy-dog-food.png"
+    },
+    {
+      "name": "Aozi Organic Dog Food 1.5kg",
+      "brand": "Aozi",
+      "code": "AOZ-006",
+      "category": "Dry Food",
+      "price": 780,
+      "image": "https://aozi.com.ph/wp-content/uploads/2021/03/aozi-organic-dog-food.png"
+    },
+    {
+      "name": "Purina Pro Plan Adult Chicken 2.5kg",
+      "brand": "Purina Pro Plan",
+      "code": "PRP-007",
+      "category": "Dry Food",
+      "price": 950,
+      "image": "https://www.purina.com.ph/sites/default/files/2021-02/proplan-adult-chicken.png"
+    },
+    {
+      "name": "SmartHeart Adult Beef 1kg",
+      "brand": "SmartHeart",
+      "code": "SMH-008",
+      "category": "Dry Food",
+      "price": 150,
+      "image": "https://www.smartheart.co.th/wp-content/uploads/2020/06/smartheart-adult-beef.png"
+    }
+  ]  

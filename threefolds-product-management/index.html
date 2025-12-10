@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ThreeFolds – Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Global styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <!-- Page-specific styles -->
+  <link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body>
+  <header class="tf-header">
+    <div class="tf-brand">
+      <img src="assets/img/logo.png" alt="ThreeFolds Logo" class="tf-logo">
+      <span class="tf-brand-name">ThreeFolds</span>
+    </div>
+  </header>
+
+  <main class="login-main">
+    <section class="login-card">
+      <h1 class="login-title">Sign in to ThreeFolds</h1>
+
+      <form id="loginForm" class="login-form">
+        <div class="form-group">
+          <label for="firstName">First Name</label>
+          <input id="firstName" name="firstName" type="text" required>
+        </div>
+
+        <div class="form-group">
+          <label for="lastName">Last Name</label>
+          <input id="lastName" name="lastName" type="text" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="role">Role</label>
+          <select id="role" name="role">
+            <option value="admin">Admin</option>
+            <option value="viewer">Viewer</option>
+          </select>
+        </div>
+
+        <div class="form-footer">
+          <label class="checkbox-inline">
+            <input type="checkbox" id="rememberMe">
+            Remember me
+          </label>
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary login-btn">
+          Log In
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

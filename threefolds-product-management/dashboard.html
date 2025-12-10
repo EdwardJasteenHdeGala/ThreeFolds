@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ThreeFolds – Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+  <header class="tf-header">
+    <div class="tf-brand">
+      <img src="assets/img/logo.png" alt="ThreeFolds Logo" class="tf-logo">
+      <span class="tf-brand-name">ThreeFolds</span>
+    </div>
+    <div class="tf-header-actions">
+      <button id="themeToggle" class="btn btn-ghost">Toggle Theme</button>
+      <button class="btn btn-outline" onclick="window.location.href='products.html'">
+        Products
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="main-content">
+      <section class="dashboard-cards" id="dashboardCards"></section>
+      <section class="dashboard-graph">
+        <h2>Price Trend Overview</h2>
+        <canvas id="priceTrendChart"></canvas>
+      </section>
+
+      <section class="activity-log">
+        <h2>Recent Activity (Undo/Redo Stack)</h2>
+        <ul id="activityList"></ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/components/sidebar.js"></script>
+  <script src="assets/components/graph.js"></script>
+  <script src="assets/js/dashboardCards.js"></script>
+  <script src="assets/js/history.js"></script>
+  <script src="assets/components/theme.js"></script>
+</body>
+</html>

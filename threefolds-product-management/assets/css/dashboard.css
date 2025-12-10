@@ -1,0 +1,80 @@
+/* DASHBOARD PAGE */
+
+.sidebar {
+    background: var(--maroon-dark);
+    padding: 1.5rem 1rem;
+    color: var(--white);
+    min-height: calc(100vh - 60px);
+  }
+  
+  .sidebar h2 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .sidebar li {
+    padding: 0.6rem 0.5rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .sidebar li:hover {
+    background: rgba(255, 255, 255, 0.15);
+  }
+  
+  .dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .dashboard-cards .card {
+    text-align: center;
+    padding: 1.2rem;
+  }
+  
+  .dashboard-cards .card h3 {
+    margin: 0;
+    font-size: 1rem;
+    color: var(--maroon-dark);
+  }
+  
+  .dashboard-cards .card p {
+    margin: 0.5rem 0 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--maroon);
+  }
+  
+  .dashboard-graph {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+  }
+  
+  .activity-log {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  
+  .activity-log ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .activity-log li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--gray-light);
+  }  

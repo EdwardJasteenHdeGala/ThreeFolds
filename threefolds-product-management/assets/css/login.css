@@ -1,0 +1,58 @@
+/* LOGIN PAGE */
+
+.login-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    min-height: calc(100vh - 60px);
+  }
+  
+  .login-card {
+    background: var(--white);
+    padding: 2rem 2.5rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 420px;
+  }
+  
+  .login-title {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    color: var(--maroon-dark);
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+  
+  .login-form .form-group input,
+  .login-form .form-group select {
+    background: var(--beige-light);
+  }
+  
+  .form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.5rem 0 1rem;
+    font-size: 0.85rem;
+  }
+  
+  .checkbox-inline {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  
+  .forgot-link {
+    color: var(--maroon);
+    font-weight: 500;
+  }
+  
+  .login-btn {
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    font-size: 1rem;
+  }  

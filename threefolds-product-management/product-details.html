@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ThreeFolds – Product Details</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/product-details.css">
+</head>
+<body>
+  <header class="tf-header">
+    <div class="tf-brand">
+      <img src="assets/img/logo.png" alt="ThreeFolds Logo" class="tf-logo">
+      <span class="tf-brand-name">ThreeFolds</span>
+    </div>
+    <div class="tf-header-actions">
+      <button class="btn btn-outline" onclick="window.location.href='products.html'">
+        Back to Products
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <main class="product-detail-main">
+      <section class="product-hero">
+        <div class="product-image-wrapper">
+          <img id="detailImage" src="" alt="Product image" class="product-image">
+        </div>
+        <div class="product-main-info">
+          <h1 id="detailName">Product Name</h1>
+          <p id="detailBrand" class="detail-brand">Brand</p>
+          <p id="detailCode" class="detail-code">Code</p>
+          <p id="detailCategory" class="detail-category">Category</p>
+          <p id="detailPrice" class="detail-price">₱0.00</p>
+        </div>
+      </section>
+
+      <section class="product-update-section">
+        <h2>Update Price (Queued)</h2>
+        <form id="priceUpdateForm">
+          <div class="form-group">
+            <label for="newPrice">New Price</label>
+            <input id="newPrice" type="number" min="0" step="1" required>
+          </div>
+          <button type="submit" class="btn btn-primary">Queue Update</button>
+        </form>
+
+        <h3>Pending Price Updates (Queue)</h3>
+        <ul id="pendingUpdatesList"></ul>
+      </section>
+
+      <section class="product-history-section">
+        <h2>Price History</h2>
+        <canvas id="priceHistoryChart"></canvas>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/queue.js"></script>
+  <script src="assets/components/graph.js"></script>
+  <script src="assets/js/productDetails.js"></script>
+</body>
+</html>
